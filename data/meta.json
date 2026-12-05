@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-04",
-  "fetched_at_utc": "2026-12-04T15:18:41Z",
+  "fetched_at_utc": "2026-12-05T16:03:50Z",
   "counts": {
     "YAT": {
       "universe_rows": 18116,
@@ -9,16 +9,16 @@
     },
     "EMK": {
       "universe_rows": 3600,
-      "returns_rows": 402,
-      "fees_rows": 400
+      "returns_rows": 0,
+      "fees_rows": 0
     },
     "BYF": {
-      "universe_rows": 324,
-      "returns_rows": 38,
-      "fees_rows": 38
+      "universe_rows": 0,
+      "returns_rows": 0,
+      "fees_rows": 0
     },
     "GYF": {
-      "universe_rows": 2367,
+      "universe_rows": 0,
       "returns_rows": 0,
       "fees_rows": 0
     },
