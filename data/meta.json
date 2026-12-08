@@ -1,30 +1,30 @@
 {
-  "as_of": "2026-12-07",
-  "fetched_at_utc": "2026-12-07T20:15:40Z",
+  "as_of": "2026-12-08",
+  "fetched_at_utc": "2026-12-08T19:02:56Z",
   "counts": {
     "YAT": {
-      "universe_rows": 14094,
+      "universe_rows": 14095,
       "returns_rows": 2132,
       "fees_rows": 2097
     },
     "EMK": {
       "universe_rows": 2800,
       "returns_rows": 0,
-      "fees_rows": 0
+      "fees_rows": 400
     },
     "BYF": {
       "universe_rows": 0,
-      "returns_rows": 0,
+      "returns_rows": 38,
       "fees_rows": 0
     },
     "GYF": {
-      "universe_rows": 0,
+      "universe_rows": 1839,
       "returns_rows": 0,
       "fees_rows": 0
     },
     "GSYF": {
       "universe_rows": 0,
-      "returns_rows": 0,
+      "returns_rows": 593,
       "fees_rows": 0
     }
   }
