@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-16",
-  "fetched_at_utc": "2026-12-16T17:41:02Z",
+  "as_of": "2026-12-17",
+  "fetched_at_utc": "2026-12-17T13:51:13Z",
   "counts": {
     "YAT": {
-      "universe_rows": 16097,
+      "universe_rows": 18107,
       "returns_rows": 2132,
       "fees_rows": 2096
     },
     "EMK": {
-      "universe_rows": 3200,
+      "universe_rows": 3600,
       "returns_rows": 0,
       "fees_rows": 0
     },
