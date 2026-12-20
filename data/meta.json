@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-18",
-  "fetched_at_utc": "2026-12-19T12:48:05Z",
+  "fetched_at_utc": "2026-12-20T12:57:13Z",
   "counts": {
     "YAT": {
       "universe_rows": 18102,
@@ -15,7 +15,7 @@
     "BYF": {
       "universe_rows": 0,
       "returns_rows": 0,
-      "fees_rows": 38
+      "fees_rows": 0
     },
     "GYF": {
       "universe_rows": 0,
@@ -23,7 +23,7 @@
       "fees_rows": 0
     },
     "GSYF": {
-      "universe_rows": 4916,
+      "universe_rows": 0,
       "returns_rows": 0,
       "fees_rows": 0
     }
